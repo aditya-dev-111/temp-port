@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "name": "Alex",
+    "headline": "Full-stack engineer & AI architect crafting next-generation digital experiences.",
+    "email": "hello@example.com",
+    "location": "San Francisco, CA",
+    "social": {
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com"
+    }
+  },
+  "skills": {
+    "frontend": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Three.js"],
+    "backend": ["Node.js", "Python", "Go", "PostgreSQL", "Redis", "GraphQL"],
+    "ai_ml": ["OpenAI API", "LangChain", "HuggingFace", "TensorFlow", "PyTorch"],
+    "tools": ["Git", "Docker", "AWS", "Vercel", "Figma"]
+  },
+  "projects": [
+    {
+      "title": "Aura AI Chat",
+      "category": "AI",
+      "description": "An intelligent conversational interface integrating multiple LLMs with real-time streaming and persistent memory.",
+      "tech": ["Next.js", "OpenAI", "Prisma", "Tailwind"],
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "title": "Quantum Finance",
+      "category": "Web3",
+      "description": "DeFi dashboard providing real-time analytics, portfolio tracking, and smart contract interaction.",
+      "tech": ["React", "Ethers.js", "GraphQL", "Framer Motion"],
+      "github": "#",
+      "demo": "#"
+    },
+    {
+      "title": "Nexus CRM",
+      "category": "SaaS",
+      "description": "A modern, highly performant CRM built for startup sales teams with automated email workflows.",
+      "tech": ["Next.js 15", "PostgreSQL", "Stripe", "tRPC"],
+      "github": "#",
+      "demo": "#"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "TechNova",
+      "period": "2024 - Present",
+      "description": "Architecting multi-agent AI systems and scaling backend infrastructure for millions of queries."
+    },
+    {
+      "role": "Frontend Developer",
+      "company": "DesignSync",
+      "period": "2021 - 2024",
+      "description": "Led the migration from legacy React to Next.js App Router, improving load times by 40%."
+    }
+  ],
+  "blog": [
+    {
+      "title": "Building with Next.js 15: What's New",
+      "date": "Oct 12, 2026",
+      "readTime": "5 min read",
+      "excerpt": "A deep dive into the performance improvements and new features of the latest Next.js release."
+    },
+    {
+      "title": "The Future of UI: Glassmorphism and 3D",
+      "date": "Sep 28, 2026",
+      "readTime": "7 min read",
+      "excerpt": "Why spatial computing and 3D web experiences are becoming the new standard for premium products."
+    }
+  ]
+}
